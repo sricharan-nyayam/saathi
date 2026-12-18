@@ -4,7 +4,7 @@
 
 Developed by Sricharan Reddy Nyayam during **Hack Paradise — KAUSHALYA 2.0, CSVTU Bhilai**, an eight-hour hackathon.
 
-[Original demo](https://saikumar1125.github.io/saathi/) · [Source implementation](./app.js) · [Eligibility rules](./schemes.js) · [Automation workflow](./n8n-workflow.json)
+[Live demo](https://sricharan-nyayam.github.io/saathi/) · [Source implementation](./app.js) · [Eligibility rules](./schemes.js) · [Automation workflow](./n8n-workflow.json)
 
 ## Problem
 
@@ -56,4 +56,4 @@ This is a hackathon prototype, not a government service or an official eligibili
 
 **Sricharan Reddy Nyayam** — hackathon project developer and portfolio maintainer.
 
-Originally published in [saikumar1125/saathi](https://github.com/saikumar1125/saathi). This portfolio fork retains the original repository and commit history.
+This standalone repository preserves the original development commit history.
